@@ -11,18 +11,16 @@
 html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .site{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff;visibility:hidden}
 .sr{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
-#optA:checked~#frameA,#optB:checked~#frameB{visibility:visible}
-#optA:checked~.chooser #labA,#optB:checked~.chooser #labB{background:#fff;color:#111}
-#optA:focus-visible~.chooser #labA,#optB:focus-visible~.chooser #labB{outline:3px solid #fbbf24;outline-offset:2px}
-.chooser{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:6px;max-width:calc(100% - 16px);background:#111;color:#fff;padding:7px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.4);font-size:14px}
-.chooser .lbl{padding:0 8px 0 12px;opacity:.7;white-space:nowrap}
-.chooser button,.chooser label{display:inline-flex;align-items:center;border:0;cursor:pointer;min-height:44px;padding:0 17px;border-radius:999px;background:transparent;color:#fff;font:600 14px/1 inherit;font-family:inherit;white-space:nowrap}
-.chooser .pick{background:#16a34a;color:#fff;gap:6px}
+#optA:checked~#frameA,#optB:checked~#frameB,#optC:checked~#frameC,#optD:checked~#frameD{visibility:visible}
+#optA:checked~.chooser #labA,#optB:checked~.chooser #labB,
+#optC:checked~.chooser #labC,#optD:checked~.chooser #labD{background:#fff;color:#111}
+#optA:focus-visible~.chooser #labA,#optB:focus-visible~.chooser #labB,
+#optC:focus-visible~.chooser #labC,#optD:focus-visible~.chooser #labD{outline:3px solid #fbbf24;outline-offset:2px}
+.chooser{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:4px;max-width:calc(100% - 16px);background:#111;color:#fff;padding:7px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.4);font-size:14px}
+.chooser .lbl{padding:0 6px 0 12px;opacity:.7;white-space:nowrap}
+.chooser button,.chooser label{display:inline-flex;align-items:center;border:0;cursor:pointer;min-height:44px;padding:0 15px;border-radius:999px;background:transparent;color:#fff;font:600 14px/1 inherit;font-family:inherit;white-space:nowrap}
+.chooser .pick{background:#16a34a;color:#fff;gap:6px;margin-left:3px}
 .chooser .pick:hover{background:#15803d}
-.lang{position:fixed;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:11;display:flex;align-items:center;gap:1px;background:rgba(17,17,17,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;padding:3px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
-.lang button{appearance:none;border:0;background:transparent;color:#fff;cursor:pointer;font:600 12px/1 inherit;font-family:inherit;letter-spacing:.07em;min-height:34px;padding:0 11px;border-radius:999px;opacity:.55}
-.lang button:hover{opacity:1}
-.lang button[aria-pressed="true"]{opacity:1;background:#fff;color:#111}
 :focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
 .modal-bg{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.62);overflow:auto}
 .modal-bg.show{display:flex}
@@ -37,28 +35,42 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
 .send .em{background:#111;color:#fff}
 .send .cp,.send .no{background:#eee;color:#111}
 .status{min-height:1.3em;margin-top:10px;font-size:13px;color:#166534;text-align:center}
-@media (max-width:520px){
-  .chooser{gap:4px;padding:6px;font-size:13px}
+.letter{display:none}
+@media (max-width:860px){
   .chooser .lbl{display:none}
-  .chooser button,.chooser label{padding:0 13px;font-size:13px}
+  .chooser .word{display:none}
+  .chooser .letter{display:inline}
+  .chooser label{padding:0 14px}
+}
+@media (max-width:420px){
+  .chooser{gap:2px;padding:5px;font-size:13px}
+  .chooser label{padding:0 11px}
+  .chooser button{padding:0 13px;font-size:13px}
   .pick .long{display:none}
 }
-@media (min-width:521px){.pick .short{display:none}}
+@media (min-width:421px){.pick .short{display:none}}
 </style>
 </head>
 <body>
 <input class="sr" type="radio" name="opt" id="optA" data-i18n-attr="aria-label" aria-label="Show Option A" checked>
 <input class="sr" type="radio" name="opt" id="optB" data-i18n-attr="aria-label" aria-label="Show Option B">
-<iframe class="site" id="frameA" src="a/index.html" data-i18n-attr="title" title="Option A, the deep navy design"></iframe>
-<iframe class="site" id="frameB" src="b/index.html" data-i18n-attr="title" title="Option B, the light editorial design"></iframe>
+<input class="sr" type="radio" name="opt" id="optC" data-i18n-attr="aria-label" aria-label="Show Option C">
+<input class="sr" type="radio" name="opt" id="optD" data-i18n-attr="aria-label" aria-label="Show Option D">
+
+<iframe class="site" id="frameA" src="a/index.html" data-i18n-attr="title" title="Option A, the cream and mint design"></iframe>
+<iframe class="site" id="frameB" src="b/index.html" data-i18n-attr="title" title="Option B, the bold teal design"></iframe>
+<iframe class="site" id="frameC" src="c/index.html" data-i18n-attr="title" title="Option C, the deep navy design"></iframe>
+<iframe class="site" id="frameD" src="d/index.html" data-i18n-attr="title" title="Option D, the light editorial design"></iframe>
 
 <!-- The EN/ES switch lives inside each design's own header. Clicking it there tells this
-     shell, which passes the choice to the other design, so both stay in the same language. -->
+     shell, which passes the choice to the other three, so all four stay in one language. -->
 
 <div class="chooser">
   <span class="lbl" data-i18n>Preview:</span>
-  <label for="optA" id="labA" data-i18n>Option A</label>
-  <label for="optB" id="labB" data-i18n>Option B</label>
+  <label for="optA" id="labA"><span class="word" data-i18n>Option A</span><span class="letter">A</span></label>
+  <label for="optB" id="labB"><span class="word" data-i18n>Option B</span><span class="letter">B</span></label>
+  <label for="optC" id="labC"><span class="word" data-i18n>Option C</span><span class="letter">C</span></label>
+  <label for="optD" id="labD"><span class="word" data-i18n>Option D</span><span class="letter">D</span></label>
   <button type="button" class="pick" id="btnPick">✓ <span class="long" data-i18n>I like this one</span><span class="short" data-i18n>Pick this</span></button>
 </div>
 
@@ -83,6 +95,7 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
   const SEND_TO_WHATSAPP = "";  // digits only with country code, e.g. "15551234567"
   const SEND_TO_EMAIL = "";     // e.g. "you@example.com"
 
+  const OPTIONS = ["A", "B", "C", "D"];
   const $ = id => document.getElementById(id);
 
   /* ---------- Language ---------- */
@@ -90,12 +103,17 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
     "Roberto Román Rodríguez: website options": "Roberto Román Rodríguez: opciones de sitio web",
     "Show Option A": "Mostrar la Opción A",
     "Show Option B": "Mostrar la Opción B",
-    "Option A, the deep navy design": "Opción A, el diseño azul profundo",
-    "Option B, the light editorial design": "Opción B, el diseño claro editorial",
-    "Language": "Idioma",
+    "Show Option C": "Mostrar la Opción C",
+    "Show Option D": "Mostrar la Opción D",
+    "Option A, the cream and mint design": "Opción A, el diseño crema y menta",
+    "Option B, the bold teal design": "Opción B, el diseño verde azulado",
+    "Option C, the deep navy design": "Opción C, el diseño azul profundo",
+    "Option D, the light editorial design": "Opción D, el diseño claro editorial",
     "Preview:": "Vista previa:",
     "Option A": "Opción A",
     "Option B": "Opción B",
+    "Option C": "Opción C",
+    "Option D": "Opción D",
     "I like this one": "Me gusta esta",
     "Pick this": "Elijo esta",
     "Add any notes or changes you'd like, then send your choice.": "Agrega las notas o los cambios que quieras y envía tu elección.",
@@ -114,9 +132,17 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
           body: (o, n) => "Portafolio de Roberto: elijo la Opción " + o + ".\n\nNotas:\n" + (n || "(ninguna)"),
           copied: "Copiado. Pégalo en un mensaje.", manual: "Selecciona el texto de arriba y cópialo." }
   };
+  const origTitle = document.title;
   let lang = "en";
+  let current = "A";
   const origText = new WeakMap(), origAttr = new WeakMap();
 
+  function tellFrames() {
+    OPTIONS.forEach(o => {
+      const w = $("frame" + o).contentWindow;
+      if (w) { try { w.postMessage({ rrLang: lang }, "*"); } catch (e) {} }
+    });
+  }
   function setLang(to) {
     lang = (to === "es") ? "es" : "en";
     document.documentElement.lang = lang;
@@ -132,35 +158,24 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
       el.setAttribute(a, (lang === "es" && T[en]) ? T[en] : en);
     });
     document.title = (lang === "es" && T[origTitle]) ? T[origTitle] : origTitle;
-    document.querySelectorAll("[data-lang-btn]").forEach(b =>
-      b.setAttribute("aria-pressed", b.getAttribute("data-lang-btn") === lang ? "true" : "false"));
     $("modalTitle").textContent = COPY[lang].picked(current);
     try { localStorage.setItem("rrLang", lang); } catch (e) {}
-    ["frameA", "frameB"].forEach(id => {
-      const w = $(id).contentWindow;
-      if (w) { try { w.postMessage({ rrLang: lang }, "*"); } catch (e) {} }
-    });
+    tellFrames();
     refreshLinks();
   }
-  const origTitle = document.title;
-
-  document.addEventListener("click", e => {
-    const b = e.target.closest("[data-lang-btn]");
-    if (b) setLang(b.getAttribute("data-lang-btn"));
-  });
   // Keep the shell in step if someone switches language inside a design.
   window.addEventListener("message", e => {
     if (e.data && (e.data.rrLangFromFrame === "en" || e.data.rrLangFromFrame === "es") && e.data.rrLangFromFrame !== lang) setLang(e.data.rrLangFromFrame);
   });
-  ["frameA", "frameB"].forEach(id => $(id).addEventListener("load", () => {
-    try { $(id).contentWindow.postMessage({ rrLang: lang }, "*"); } catch (e) {}
+  OPTIONS.forEach(o => $("frame" + o).addEventListener("load", () => {
+    try { $("frame" + o).contentWindow.postMessage({ rrLang: lang }, "*"); } catch (e) {}
   }));
 
   /* ---------- Choosing ---------- */
-  let current = "A";
-  // The two designs switch with plain radio buttons, so switching works even where scripts are off.
+  // The designs switch with plain radio buttons, so switching works even where scripts are off.
   function showOption(opt) { $("opt" + opt).checked = true; current = opt; }
-  $("optA").onchange = $("optB").onchange = () => { current = $("optB").checked ? "B" : "A"; };
+  function readCurrent() { current = OPTIONS.find(o => $("opt" + o).checked) || "A"; }
+  OPTIONS.forEach(o => { $("opt" + o).onchange = readCurrent; });
   function message() { return COPY[lang].body(current, $("notes").value.trim()); }
   function refreshLinks() {
     const text = encodeURIComponent(message());
@@ -168,7 +183,7 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
     $("sendEm").href = "mailto:" + SEND_TO_EMAIL + "?subject=" + encodeURIComponent(COPY[lang].subject(current)) + "&body=" + text;
   }
   function openPick() {
-    current = $("optB").checked ? "B" : "A";
+    readCurrent();
     $("modalTitle").textContent = COPY[lang].picked(current);
     $("status").textContent = "";
     refreshLinks();
@@ -185,12 +200,12 @@ html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-app
     try { await navigator.clipboard.writeText(message()); $("status").textContent = COPY[lang].copied; }
     catch (e) { $("notes").value = message(); $("notes").select(); $("status").textContent = COPY[lang].manual; }
   };
-  // Keyboard: 1 or 2 switches designs, Escape closes the dialog
+  // Keyboard: 1 to 4 switches designs, Escape closes the dialog
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && $("modal").classList.contains("show")) return closePick();
     if (e.target.tagName === "TEXTAREA") return;
-    if (e.key === "1") showOption("A");
-    if (e.key === "2") showOption("B");
+    const i = OPTIONS[Number(e.key) - 1];
+    if (i) showOption(i);
   });
 
   let start = (location.search.match(/[?&]lang=(en|es)\b/) || [])[1];
