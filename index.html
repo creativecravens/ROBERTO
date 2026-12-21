@@ -1,216 +1,1018 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Roberto Román Rodríguez: website options</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a2a4f'/%3E%3Cpath d='M9 23V9h6a4 4 0 0 1 0 8h-2l5 6h-3l-4.6-6H12v6z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roberto Román Rodríguez | Public health, case management, data and reporting</title>
+<meta name="description" content="Bilingual (Spanish/English) public health professional in Costa Rica with case management and data experience since 2016. Project Officer at Defensa de Niñas y Niños Internacional (DNI), serving vulnerable populations.">
+<meta name="author" content="Roberto Román Rodríguez">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Roberto Román Rodríguez, public health professional">
+<meta property="og:description" content="Data, case management, community programs and bilingual guest relations. Based in Tibás, Costa Rica.">
+<meta name="theme-color" content="#0a2a4f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231565c0'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Roberto Román Rodríguez",
+  "jobTitle": "Project Officer, Integrémonos Program",
+  "description": "Bilingual public health professional with case management and data experience since 2016, serving vulnerable populations as Project Officer at Defensa de Niñas y Niños Internacional (DNI).",
+  "email": "mailto:rroman750@gmail.com",
+  "telephone": "+506 8921 7923",
+  "address": { "@type": "PostalAddress", "addressLocality": "Tibás", "addressCountry": "CR" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad de Costa Rica" },
+  "worksFor": [
+    { "@type": "Organization", "name": "Defensa de Niñas y Niños Internacional (DNI) Costa Rica" },
+    { "@type": "Organization", "name": "APTS Centro Colón" }
+  ],
+  "knowsLanguage": ["es", "en"],
+  "sameAs": ["https://www.linkedin.com/in/roberto-rom%C3%A1n-rodr%C3%ADguez-314051202"],
+  "knowsAbout": ["Public health", "Case management", "Triage", "Referrals", "Safeguarding", "Audit-ready reporting", "Data collection", "Data analysis", "Community needs assessment", "Health promotion", "SPSS", "Stata", "HIPAA", "ADA Title I"]
+}
+</script>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden;background:#111;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.site{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff;visibility:hidden}
-.sr{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
-#optA:checked~#frameA,#optB:checked~#frameB,#optC:checked~#frameC,#optD:checked~#frameD{visibility:visible}
-#optA:checked~.chooser #labA,#optB:checked~.chooser #labB,
-#optC:checked~.chooser #labC,#optD:checked~.chooser #labD{background:#fff;color:#111}
-#optA:focus-visible~.chooser #labA,#optB:focus-visible~.chooser #labB,
-#optC:focus-visible~.chooser #labC,#optD:focus-visible~.chooser #labD{outline:3px solid #fbbf24;outline-offset:2px}
-.chooser{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:4px;max-width:calc(100% - 16px);background:#111;color:#fff;padding:7px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.4);font-size:14px}
-.chooser .lbl{padding:0 6px 0 12px;opacity:.7;white-space:nowrap}
-.chooser button,.chooser label{display:inline-flex;align-items:center;border:0;cursor:pointer;min-height:44px;padding:0 15px;border-radius:999px;background:transparent;color:#fff;font:600 14px/1 inherit;font-family:inherit;white-space:nowrap}
-.chooser .pick{background:#16a34a;color:#fff;gap:6px;margin-left:3px}
-.chooser .pick:hover{background:#15803d}
-:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
-.modal-bg{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.62);overflow:auto}
-.modal-bg.show{display:flex}
-.modal{background:#fff;color:#111;width:100%;max-width:440px;border-radius:18px;padding:26px 22px 22px}
-.modal h2{font-size:22px;line-height:1.2;margin-bottom:8px}
-.modal p{color:#555;line-height:1.5;margin-bottom:16px;font-size:15px}
-.modal label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
-.modal textarea{display:block;width:100%;min-height:96px;padding:11px;border:1px solid #cfcfcf;border-radius:10px;font:inherit;font-size:16px;margin-bottom:16px;resize:vertical}
-.send{display:grid;gap:10px}
-.send a,.send button{display:flex;align-items:center;justify-content:center;min-height:48px;border:0;border-radius:10px;cursor:pointer;font:600 15px/1 inherit;font-family:inherit;text-decoration:none;padding:0 16px}
-.send .wa{background:#16a34a;color:#fff}
-.send .em{background:#111;color:#fff}
-.send .cp,.send .no{background:#eee;color:#111}
-.status{min-height:1.3em;margin-top:10px;font-size:13px;color:#166534;text-align:center}
-.letter{display:none}
-@media (max-width:860px){
-  .chooser .lbl{display:none}
-  .chooser .word{display:none}
-  .chooser .letter{display:inline}
-  .chooser label{padding:0 14px}
+@font-face{font-family:"Besley";font-style:normal;font-weight:400 900;font-display:swap;src:url(assets/besley.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url(assets/atkinson.woff2) format("woff2")}
+
+:root{
+  --navy:#0a2a4f;
+  --navy-2:#123b6b;
+  --ink:#0d2238;
+  --ink-soft:#4a5f78;
+  --muted:#6f8299;
+  --paper:#f5f9fd;
+  --card:#ffffff;
+  --line:#d9e6f3;
+  --line-2:#bcd3ea;
+  --gold:#8ccaf5;
+  --gold-deep:#1565c0;
+  --teal:#1565c0;
+  --teal-wash:#e3f0fc;
+  --blue-mid:#2f80d1;
+  --sky:#8ccaf5;
+  --ice:#e3f0fc;
+  --display:"Besley","Georgia",serif;
+  --text:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1160px;
+  --gutter:clamp(20px,4vw,48px);
+  --r:14px;
+  --shadow:0 1px 2px rgba(10,42,79,.05),0 8px 28px rgba(10,42,79,.07);
 }
-@media (max-width:420px){
-  .chooser{gap:2px;padding:5px;font-size:13px}
-  .chooser label{padding:0 11px}
-  .chooser button{padding:0 13px;font-size:13px}
-  .pick .long{display:none}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,ol,dl,dt,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+::selection{background:var(--gold);color:var(--navy)}
+
+.wrap{width:min(100% - 2*var(--gutter),var(--wrap));margin-inline:auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--gold);color:var(--navy);font-weight:600;padding:10px 16px;border-radius:8px;text-decoration:none}
+.skip:focus{top:12px}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 .8125rem/1.2 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;border-radius:2px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 1rem/1 var(--text);text-decoration:none;white-space:nowrap;transition:background-color .18s ease,color .18s ease,border-color .18s ease,transform .18s ease}
+.btn svg{width:18px;height:18px;flex:none}
+.btn--gold{background:var(--gold);color:var(--navy);border:2px solid var(--gold)}
+.btn--gold:hover{background:#b5dcf8;border-color:#b5dcf8;transform:translateY(-1px)}
+.btn--ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35)}
+.btn--ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn--small{min-height:40px;padding:0 18px;font-size:.9375rem}
+.btn--navy{background:var(--navy);color:#fff;border:2px solid var(--navy)}
+.btn--navy:hover{background:var(--navy-2);border-color:var(--navy-2)}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(245,249,253,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav__in{display:flex;align-items:center;gap:20px;min-height:68px}
+.nav__brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none}
+.nav__name{font:600 1.0625rem/1.1 var(--display);letter-spacing:-.01em}
+.nav__links{display:flex;gap:2px}
+.nav__links a{display:block;padding:8px 12px;font-size:.9375rem;line-height:1.2;color:var(--ink-soft);text-decoration:none;border-radius:8px}
+.nav__links a:hover{color:var(--ink);background:var(--ice)}
+.nav__links a[aria-current="true"]{color:var(--teal);background:var(--ice);font-weight:600}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding-block:clamp(56px,8vw,104px) clamp(120px,13vw,170px)}
+.hero::after{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-200px;border-radius:50%;background:var(--navy-2)}
+.hero__grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);column-gap:clamp(36px,6vw,88px);align-items:center}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{margin-top:20px;font:500 clamp(2.875rem,6.6vw,5.5rem)/.98 var(--display);letter-spacing:-.03em}
+.hero h1 span{display:block}
+.hero h1 span:last-child{color:var(--gold)}
+.hero__lead{margin-top:clamp(20px,2.6vw,30px);max-width:33em;font-size:clamp(1.125rem,1.6vw,1.3125rem);line-height:1.55;color:#d3e4f5}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:clamp(26px,3.2vw,38px)}
+.hero__link{margin-left:6px;font-weight:600;color:#fff;text-decoration:underline;text-decoration-color:var(--sky);text-decoration-thickness:2px;text-underline-offset:.25em}
+.hero__link:hover{color:var(--gold)}
+
+.portrait{position:relative;justify-self:end;width:100%;max-width:360px}
+.portrait__frame{position:relative;border-radius:22px;padding:8px;background:var(--blue-mid)}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:16px;background:var(--navy-2)}
+.portrait__tag{position:absolute;left:-22px;bottom:28px;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 12px;border-radius:999px;background:#fff;color:var(--navy);font-size:.875rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.portrait__tag i{width:10px;height:10px;border-radius:50%;background:var(--blue-mid);box-shadow:0 0 0 4px var(--ice)}
+
+/* Stats */
+.stats{position:relative;z-index:2;margin-top:clamp(-96px,-9vw,-72px)}
+.stats__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.stat{display:flex;flex-direction:column;padding:24px 26px}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat__num{font:600 clamp(1.75rem,3vw,2.375rem)/1 var(--display);letter-spacing:-.02em;color:var(--navy)}
+.stat__label{margin-top:8px;font-size:.9375rem;line-height:1.4;color:var(--ink-soft)}
+
+/* Section scaffolding */
+.sec{scroll-margin-top:80px;padding-block:clamp(64px,8vw,104px)}
+.sec--alt{background:#eaf3fb}
+.sec__head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px 32px;margin-bottom:clamp(28px,4vw,48px)}
+.sec__title{margin-top:12px;font:500 clamp(1.875rem,3.4vw,2.75rem)/1.1 var(--display);letter-spacing:-.022em;text-wrap:balance}
+.sec__sub{max-width:34em;color:var(--ink-soft)}
+
+/* Profile */
+.profile{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.profile__lead{font:400 clamp(1.25rem,2vw,1.5625rem)/1.5 var(--display);letter-spacing:-.006em}
+.profile__more{margin-top:20px;color:var(--ink-soft)}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 24px;box-shadow:var(--shadow)}
+.facts > div{padding-block:16px}
+.facts > div + div{border-top:1px solid var(--line)}
+.facts dt{font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.facts dd{margin-top:4px;font-weight:600;line-height:1.45}
+.facts dd small{display:block;font-weight:400;color:var(--ink-soft);font-size:.9375rem}
+
+/* Career plot */
+.plot__body{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,290px);column-gap:clamp(24px,4vw,56px);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3.5vw,40px);box-shadow:var(--shadow)}
+.chart{--dot:clamp(16px,1.9vw,22px);--gap:clamp(5px,.6vw,7px)}
+.chart__cols{display:grid;grid-template-columns:repeat(12,minmax(0,1fr))}
+.col{display:flex;flex-direction:column;justify-content:flex-end}
+.col__stack{display:flex;flex-direction:column-reverse;align-items:center;gap:var(--gap);min-height:calc(5*var(--dot) + 6*var(--gap));padding-bottom:var(--gap)}
+.dot{position:relative;display:block;width:var(--dot);height:var(--dot);padding:0;border:0;border-radius:50%;background:var(--navy);cursor:pointer;transition:background-color .15s ease,transform .15s ease}
+.dot::after{content:"";position:absolute;inset:-4px -8px}
+.dot:hover,.dot.is-active{background:var(--gold);transform:scale(1.15);box-shadow:0 0 0 3px var(--navy)}
+.dot:focus-visible{border-radius:50%}
+.col__year{border-top:2px solid var(--line-2);padding-top:9px;text-align:center;font:500 .8125rem/1.2 var(--text);color:var(--muted);font-variant-numeric:tabular-nums}
+.col__year .y2{display:none}
+
+.chart__spans{display:grid;row-gap:16px;margin-top:clamp(22px,3vw,32px)}
+.span{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));row-gap:7px}
+.span__label{grid-column:var(--from)/-1;font-size:.9375rem;line-height:1.35}
+.span__label b{font-weight:600}
+.span__label span{color:var(--ink-soft)}
+.span__bar{position:relative;grid-column:var(--from)/var(--to);height:12px;border-radius:6px;background:var(--navy);transform-origin:left center}
+.span--degree .span__bar{background:var(--sky)}
+.span--now .span__label{grid-column:1/-1;text-align:right}
+.span--now .span__bar{background:var(--blue-mid)}
+.span--now .span__bar::after{content:"";position:absolute;right:-4px;top:50%;width:20px;height:20px;margin-top:-10px;border:3px solid var(--navy);border-radius:50%;background:var(--sky)}
+
+.readout{background:var(--navy);color:#fff;border-radius:12px;padding:22px 22px 24px;min-height:180px}
+.readout__year{font:600 1.625rem/1 var(--display);letter-spacing:-.02em;color:var(--gold);font-variant-numeric:tabular-nums}
+.readout__name{margin-top:12px;font-weight:600;line-height:1.35}
+.readout__by{margin-top:6px;font-size:.9375rem;line-height:1.45;color:#bcd3ea}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:.875rem;color:var(--ink-soft)}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--navy)}
+.legend i.now{background:var(--blue-mid)}
+.legend i.bar{width:22px;height:8px;border-radius:4px}
+.legend i.teal{background:var(--sky)}
+
+.js .chart:not(.is-in) .dot{opacity:0}
+.js .chart:not(.is-in) .span__bar{transform:scaleX(0)}
+.chart.is-in .dot{animation:drop .55s cubic-bezier(.2,.85,.3,1.15) both;animation-delay:calc(var(--i)*95ms + 120ms)}
+.chart.is-in .span__bar{animation:draw .7s cubic-bezier(.3,.7,.2,1) both;animation-delay:calc(var(--j)*170ms + 1050ms)}
+@keyframes drop{from{opacity:0;transform:translateY(-90px)}to{opacity:1;transform:none}}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.skill{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px 26px 26px;transition:border-color .18s ease,box-shadow .18s ease}
+.skill:hover{border-color:var(--line-2);box-shadow:var(--shadow)}
+.skill dt{display:flex;align-items:baseline;gap:12px;font:600 1.1875rem/1.3 var(--display);letter-spacing:-.01em}
+.skill dt small{font:600 .8125rem/1 var(--text);color:var(--teal);font-variant-numeric:tabular-nums}
+.skill dd{margin-top:10px;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chip{display:inline-block;padding:4px 11px;border-radius:999px;background:var(--teal-wash);color:var(--teal);font-size:.8125rem;font-weight:600;line-height:1.5}
+
+/* Experience timeline */
+.timeline{position:relative;display:grid;row-gap:20px}
+.timeline::before{content:"";position:absolute;left:11px;top:14px;bottom:14px;width:2px;background:var(--line-2)}
+.role{position:relative;padding-left:48px}
+.role::before{content:"";position:absolute;left:3px;top:30px;width:18px;height:18px;border-radius:50%;background:var(--paper);border:3px solid var(--navy)}
+.role--now::before{background:var(--blue-mid);border-color:var(--blue-mid)}
+.role__card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,32px);box-shadow:var(--shadow)}
+.role__head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:start}
+.role h3{font:600 clamp(1.25rem,2vw,1.5rem)/1.25 var(--display);letter-spacing:-.012em}
+.role__dates{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:#eef3f8;color:var(--ink-soft);font-size:.875rem;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.role--now .role__dates{background:var(--ice);color:var(--teal)}
+.role--now .role__dates::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue-mid)}
+.role__org{grid-column:1/-1;color:var(--ink-soft)}
+.role__list{display:grid;row-gap:10px;margin-top:20px}
+.role__list li{position:relative;padding-left:24px}
+.role__list li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--teal);transform:rotate(45deg)}
+
+/* Certifications */
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cert{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px 22px}
+.cert__year{align-self:flex-start;padding:3px 10px;border-radius:6px;background:var(--ice);color:var(--teal);font:600 .8125rem/1.4 var(--text);font-variant-numeric:tabular-nums}
+.cert__what{font-weight:600;line-height:1.4}
+.cert__by{margin-top:auto;font-size:.9375rem;color:var(--ink-soft);line-height:1.4}
+
+/* Education */
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.edu__item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.edu__when{font-size:.875rem;font-weight:600;color:var(--teal);letter-spacing:.04em}
+.edu__what{margin-top:8px;font:600 1.25rem/1.3 var(--display)}
+.edu__by{margin-top:4px;color:var(--ink-soft)}
+
+/* Contact */
+.contact{background:var(--navy);color:#fff;padding-block:clamp(64px,8vw,104px) 0}
+.contact .eyebrow{color:var(--gold)}
+.contact :focus-visible{outline-color:var(--gold)}
+.contact__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:end}
+.contact h2{margin-top:14px;font:500 clamp(1.875rem,3.6vw,3rem)/1.1 var(--display);letter-spacing:-.022em}
+.contact__lead{margin-top:16px;max-width:30em;color:#c4cbe3;font-size:1.125rem}
+.contact__mail{display:inline-block;margin-top:28px;font:500 clamp(1.375rem,3.2vw,2.25rem)/1.15 var(--display);letter-spacing:-.02em;color:var(--gold);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.18em;overflow-wrap:anywhere}
+.contact__mail:hover{color:#fff}
+.contact__list{display:grid;gap:12px}
+.contact__list > div{display:flex;justify-content:space-between;gap:16px;padding:16px 20px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.contact__list dt{color:#a9c4e0;font-size:.9375rem}
+.contact__list dd{font-weight:600;text-align:right}
+.contact__list a{text-underline-offset:.2em}
+.contact__list a:hover{color:var(--gold)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:clamp(48px,6vw,80px);padding-block:22px 28px;border-top:1px solid rgba(255,255,255,.12);font-size:.9375rem;color:#a9c4e0}
+.foot a:hover{color:#fff}
+
+/* Smaller screens */
+@media (max-width:1040px){
+  .nav__links{display:none}
+  .certs{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media (min-width:421px){.pick .short{display:none}}
+@media (max-width:880px){
+  .plot__body{grid-template-columns:minmax(0,1fr);row-gap:20px}
+  .readout{order:-1;min-height:150px}
+  .profile,.contact__grid{grid-template-columns:minmax(0,1fr)}
+  .stats__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .sec__head{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:740px){
+  .hero__grid{grid-template-columns:minmax(0,1fr);row-gap:36px}
+  .portrait{order:-1;justify-self:start;max-width:220px}
+  .portrait__tag{left:auto;right:-14px;bottom:16px;font-size:.8125rem}
+  .actions .btn{flex:1 1 100%}
+  .hero__link{margin:4px 0 0}
+  .skills,.edu,.certs{grid-template-columns:minmax(0,1fr)}
+  .role__head{grid-template-columns:minmax(0,1fr)}
+  .role__dates{justify-self:start;grid-row:1}
+}
+@media (max-width:640px){
+  .nav__name{font-size:.9375rem}
+  .nav .btn{display:none}
+  .col__year .y4{display:none}
+  .col__year .y2{display:inline}
+  .span--long .span__label{grid-column:1/-1}
+  .stat{padding:18px 18px}
+  .contact__list > div{flex-direction:column;gap:2px}
+  .contact__list dd{text-align:left}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .chart:not(.is-in) .dot{opacity:1}
+  .js .chart:not(.is-in) .span__bar{transform:none}
+  .chart.is-in .dot,.chart.is-in .span__bar{animation:none}
+  .btn,.dot,.skill{transition:none}
+}
+
+@media print{
+  .nav,.skip,.readout,.actions,.portrait__tag{display:none}
+  body{font-size:10.5pt;background:#fff}
+  .hero,.contact{background:none;color:var(--ink)}
+  .hero::before,.hero::after{display:none}
+  .hero__lead,.contact__lead{color:var(--ink-soft)}
+  .hero h1 span:last-child{color:var(--navy)}
+  .hero{padding-block:12pt}
+  .stats{margin-top:0}
+  .sec{padding-block:14pt}
+  .chart .dot{opacity:1!important;animation:none!important}
+  .chart .span__bar{transform:none!important;animation:none!important}
+  .contact__mail{color:var(--navy)}
+  .contact__list > div{background:none;border-color:var(--line)}
+  .contact__list dt,.foot{color:var(--ink-soft)}
+  .role,.skill,.cert,.edu__item{break-inside:avoid;box-shadow:none}
+}
+
+/* Language toggle */
+.lang{display:inline-flex;align-items:center;gap:1px;flex:none}
+.lang button{appearance:none;border:0;background:transparent;cursor:pointer;color:inherit;font:600 .8125rem/1 inherit;font-family:inherit;letter-spacing:.07em;padding:9px 8px;border-radius:7px;opacity:.5;min-height:38px}
+.lang button:hover{opacity:1}
+.lang button[aria-pressed="true"]{opacity:1;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.lang span{opacity:.3;font-size:.8125rem}
+@media print{.lang{display:none}}
+
+/* ---------- live strip in the hero ---------- */
+.live{display:inline-flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:clamp(22px,2.6vw,30px);padding:9px 16px 9px 13px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:.9375rem;color:#d3e4f5}
+.live__dot{width:9px;height:9px;border-radius:50%;background:#5ddba4;box-shadow:0 0 0 4px rgba(93,219,164,.18);flex:none}
+.live__time b{color:#fff;font-variant-numeric:tabular-nums}
+.live__sep{opacity:.45}
+
+/* ---------- work samples ---------- */
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,26px);align-items:start}
+.sample{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.sample__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:20px 22px;border-bottom:1px solid var(--line)}
+.sample__kind{font:600 1.0625rem/1.3 var(--display);letter-spacing:-.01em}
+.sample__note{margin-top:3px;font-size:.875rem;color:var(--muted)}
+.sample__body{padding:clamp(18px,2.4vw,26px)}
+.seg{display:inline-flex;background:#eef3f9;border-radius:999px;padding:3px}
+.seg button{appearance:none;border:0;background:transparent;color:var(--ink-soft);cursor:pointer;font:600 .8125rem/1 var(--text);padding:9px 14px;border-radius:999px;min-height:36px}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.sheet{background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:clamp(18px,2.2vw,24px)}
+.sheet h3{font:600 1.1875rem/1.3 var(--display);letter-spacing:-.01em}
+.sheet .lead{margin-top:6px;color:var(--ink-soft);font-size:.9375rem}
+.sheet ol{counter-reset:s;margin-top:16px;display:grid;row-gap:13px}
+.sheet ol li{counter-increment:s;position:relative;padding-left:36px;font-size:.9375rem;line-height:1.45}
+.sheet ol li::before{content:counter(s);position:absolute;left:0;top:-1px;width:25px;height:25px;border-radius:50%;background:var(--ice);color:var(--teal);font:600 .8125rem/25px var(--text);text-align:center}
+.sheet ol b{display:block}
+.sheet ol span{display:block;margin-top:2px;color:var(--ink-soft)}
+.sheet .end{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line-2);font-size:.875rem;color:var(--ink-soft);display:grid;row-gap:7px}
+.sheet .end b{color:var(--ink)}
+
+/* ---------- data chart ---------- */
+.plot-wrap{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px}
+.plot-y{position:relative;font:500 .75rem/1 var(--text);color:var(--muted);font-variant-numeric:tabular-nums}
+.plot-y span{position:absolute;right:0;transform:translateY(-50%)}
+.plot{position:relative;aspect-ratio:24/11;border-left:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
+.plot svg{width:100%;height:100%;display:block;overflow:visible}
+.plot .grid{stroke:var(--line);stroke-width:.35;vector-effect:non-scaling-stroke}
+.plot .ln{fill:none;stroke:var(--blue-mid);stroke-width:2.2;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.plot .pt{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--navy);border:2px solid #fff}
+.plot .pt--end{background:var(--teal)}
+.plot .lab{position:absolute;font:600 .8125rem/1 var(--text);color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.plot-x{display:flex;justify-content:space-between;margin-top:8px;font:500 .75rem/1 var(--text);color:var(--muted);font-variant-numeric:tabular-nums}
+.chart-read{margin-top:16px;color:var(--ink-soft);font-size:.9375rem}
+.chart-src{margin-top:10px;font-size:.8125rem;color:var(--muted)}
+.linkish{appearance:none;border:0;background:transparent;color:var(--teal);cursor:pointer;font:600 .875rem/1 var(--text);padding:10px 0;min-height:40px;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px}
+.data-table{width:100%;margin-top:6px;border-collapse:collapse;font-size:.875rem;font-variant-numeric:tabular-nums}
+.data-table th,.data-table td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}
+.data-table th{color:var(--muted);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.table-scroll{max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+
+/* ---------- hiring ---------- */
+.hire{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tz{display:grid;row-gap:12px;margin-top:20px}
+.tz-row[hidden]{display:none}
+.tz-row{display:grid;grid-template-columns:minmax(96px,auto) minmax(0,1fr) minmax(108px,auto);gap:14px;align-items:center}
+.tz-row.is-you .tz-name b{color:var(--teal)}
+.tz-name{font-size:.9375rem}
+.tz-name b{display:block;font-weight:600}
+.tz-name small{display:block;color:var(--muted);font-size:.75rem;margin-top:2px}
+.tz-track{position:relative;height:13px;border-radius:7px;background:#e7eef6;overflow:hidden}
+.tz-track::after{content:"";position:absolute;left:20%;width:53.34%;top:0;bottom:0;background:repeating-linear-gradient(45deg,rgba(10,42,79,.07) 0 5px,transparent 5px 10px)}
+.tz-bar{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--blue-mid)}
+.tz-row.is-you .tz-bar{background:var(--navy)}
+.tz-val{text-align:right;font-size:.875rem;font-variant-numeric:tabular-nums}
+.tz-val b{display:block;font-weight:600}
+.tz-val small{display:block;color:var(--muted);font-size:.75rem;margin-top:2px}
+.tz-key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:.8125rem;color:var(--muted)}
+.tz-key span{display:inline-flex;align-items:center;gap:7px}
+.tz-key i{width:20px;height:9px;border-radius:5px;background:var(--blue-mid)}
+.tz-key i.band{background:repeating-linear-gradient(45deg,rgba(10,42,79,.18) 0 5px,#e7eef6 5px 10px)}
+.hire-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,30px);box-shadow:var(--shadow)}
+.hire-card + .hire-card{margin-top:16px}
+.hire-card h3{font:600 1.1875rem/1.3 var(--display);letter-spacing:-.01em}
+.hire-card p{margin-top:10px;color:var(--ink-soft);font-size:.9375rem}
+.roles{display:grid;row-gap:9px;margin-top:16px}
+.roles li{display:flex;align-items:flex-start;gap:11px;font-size:.9375rem;line-height:1.4}
+.roles i{flex:none;width:19px;height:19px;margin-top:1px;border-radius:5px;background:var(--ice);position:relative}
+.roles i::after{content:"";position:absolute;left:5px;top:4px;width:5px;height:9px;border:solid var(--teal);border-width:0 2.2px 2.2px 0;transform:rotate(42deg)}
+@media (max-width:980px){
+  .samples,.hire{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+  .tz-row{grid-template-columns:minmax(78px,auto) minmax(0,1fr);row-gap:6px}
+  .tz-val{grid-column:1/-1;text-align:left}
+  .tz-val small{display:inline;margin-left:8px}
+}
+@media print{.seg,.linkish,.live{display:none}.samples,.hire{grid-template-columns:1fr}}
 </style>
 </head>
-<body>
-<input class="sr" type="radio" name="opt" id="optA" data-i18n-attr="aria-label" aria-label="Show Option A" checked>
-<input class="sr" type="radio" name="opt" id="optB" data-i18n-attr="aria-label" aria-label="Show Option B">
-<input class="sr" type="radio" name="opt" id="optC" data-i18n-attr="aria-label" aria-label="Show Option C">
-<input class="sr" type="radio" name="opt" id="optD" data-i18n-attr="aria-label" aria-label="Show Option D">
+<body id="top">
+<script>document.documentElement.classList.add('js')</script>
+<a class="skip" href="#main">Skip to content</a>
 
-<iframe class="site" id="frameA" src="a/index.html" data-i18n-attr="title" title="Option A, the cream and mint design"></iframe>
-<iframe class="site" id="frameB" src="b/index.html" data-i18n-attr="title" title="Option B, the bold teal design"></iframe>
-<iframe class="site" id="frameC" src="c/index.html" data-i18n-attr="title" title="Option C, the deep navy design"></iframe>
-<iframe class="site" id="frameD" src="d/index.html" data-i18n-attr="title" title="Option D, the light editorial design"></iframe>
-
-<!-- The EN/ES switch lives inside each design's own header. Clicking it there tells this
-     shell, which passes the choice to the other three, so all four stay in one language. -->
-
-<div class="chooser">
-  <span class="lbl" data-i18n>Preview:</span>
-  <label for="optA" id="labA"><span class="word" data-i18n>Option A</span><span class="letter">A</span></label>
-  <label for="optB" id="labB"><span class="word" data-i18n>Option B</span><span class="letter">B</span></label>
-  <label for="optC" id="labC"><span class="word" data-i18n>Option C</span><span class="letter">C</span></label>
-  <label for="optD" id="labD"><span class="word" data-i18n>Option D</span><span class="letter">D</span></label>
-  <button type="button" class="pick" id="btnPick">✓ <span class="long" data-i18n>I like this one</span><span class="short" data-i18n>Pick this</span></button>
-</div>
-
-<div class="modal-bg" id="modal">
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <h2 id="modalTitle">You picked Option A</h2>
-    <p data-i18n>Add any notes or changes you'd like, then send your choice.</p>
-    <label for="notes" data-i18n>Notes (optional)</label>
-    <textarea id="notes" data-i18n-attr="placeholder" placeholder="e.g. Love this one, but can the button be blue?"></textarea>
-    <div class="send">
-      <a class="wa" id="sendWa" target="_blank" rel="noopener" data-i18n>Send on WhatsApp</a>
-      <a class="em" id="sendEm" data-i18n>Send by email</a>
-      <button type="button" class="cp" id="sendCp" data-i18n>Copy my choice</button>
-      <button type="button" class="no" id="keep" data-i18n>Keep looking</button>
-    </div>
-    <div class="status" id="status" aria-live="polite"></div>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="nav__brand" href="#top"><span class="nav__name">Roberto Román Rodríguez</span></a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#certifications">Credentials</a></li>
+        <li><a href="#hiring">Hiring me</a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-lang-btn="es" aria-pressed="false">ES</button></div>
+    <a class="btn btn--navy btn--small" href="#contact">Contact</a>
   </div>
-</div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="h-name">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Public health · Case management · Data and reporting · Bilingual</p>
+        <h1 id="h-name"><span>Roberto</span> <span>Román Rodríguez</span></h1>
+        <p class="hero__lead">I connect people in vulnerable situations with the services they need, and I keep the records that show what was done and why. Bilingual public health professional, case management and data since 2016.</p>
+        <div class="actions">
+          <a class="btn btn--gold" href="mailto:rroman750@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+          <a class="btn btn--ghost" href="tel:+50689217923"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+506 8921 7923</a>
+          <a class="hero__link" href="https://www.linkedin.com/in/roberto-rom%C3%A1n-rodr%C3%ADguez-314051202" target="_blank" rel="noopener">LinkedIn profile</a>
+        </div>
+        <p class="live" id="live">
+          <i class="live__dot" id="live-dot" aria-hidden="true"></i>
+          <span class="live__time"><b id="live-clock">--:--</b> in Tibás</span>
+          <span class="live__sep" aria-hidden="true">·</span>
+          <span id="live-state">Open to full-time work</span>
+        </p>
+      </div>
+      <figure class="portrait">
+        <div class="portrait__frame">
+          <img src="assets/roberto.jpg" width="720" height="900" alt="Portrait of Roberto Román Rodríguez">
+        </div>
+        <figcaption class="portrait__tag"><i aria-hidden="true"></i>Tibás, Costa Rica</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap">
+      <dl class="stats__grid">
+        <div class="stat"><dt class="stat__label">In public health work since</dt><dd class="stat__num" style="order:-1">2016</dd></div>
+        <div class="stat"><dt class="stat__label">Certifications from WHO, PAHO, NIH and McKinsey</dt><dd class="stat__num" style="order:-1">9</dd></div>
+        <div class="stat"><dt class="stat__label">Current roles, both since 2024</dt><dd class="stat__num" style="order:-1">2</dd></div>
+        <div class="stat"><dt class="stat__label">Spanish and English</dt><dd class="stat__num" style="order:-1">ES · EN</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <section class="sec" id="profile" aria-labelledby="h-profile">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Profile</p><h2 class="sec__title" id="h-profile">Data, people and follow-through</h2></div>
+      </div>
+      <div class="profile">
+        <div>
+          <p class="profile__lead">I am a bilingual public health professional with case management and data experience since 2016. I specialize in turning community data into actionable insights that support vulnerable populations and improve healthcare outcomes.</p>
+          <p class="profile__more">My work has covered case management and stakeholder management across healthcare systems and digital data platforms, and I am quick to learn new systems. Day to day, that means case assistance, issue resolution, documentation review and policy compliance, handled with professionalism and confidentiality. Since July 2024 I have also worked part-time as the English-language guest coordinator at APTS Centro Colón in San José, making sure international guests arrive safely and settle into their apartments smoothly.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Current roles</dt><dd>Project Officer, Integrémonos Program, DNI Costa Rica<small>February 2024 to present</small></dd><dd>Bilingual Guest Relations Coordinator, APTS Centro Colón<small>July 2024 to present, part-time</small></dd></div>
+          <div><dt>Degree</dt><dd>BA in Health Promotion<small lang="es">Universidad de Costa Rica</small></dd></div>
+          <div><dt>Languages</dt><dd>Spanish and English</dd></div>
+          <div><dt>Based in</dt><dd>Tibás, Costa Rica</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="career" aria-labelledby="h-plot">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Career at a glance</p><h2 class="sec__title" id="h-plot">Ten years of public health work, plotted</h2></div>
+        <p class="sec__sub">Each dot is one certification, stacked on the year it was earned. The bars show my degree and the roles I have held.</p>
+      </div>
+
+      <div class="plot__body">
+        <div class="chart" id="chart">
+          <ol class="chart__cols" aria-label="Certifications earned each year, 2015 to 2026">
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2015</span><span class="y2">15</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2016</span><span class="y2">16</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2017</span><span class="y2">17</span></div></li>
+            <li class="col"><div class="col__stack">
+              <button type="button" class="dot" style="--i:0" data-year="2018" data-name="Protecting Human Research Participants" data-by="National Institutes of Health (NIH)" aria-label="2018: Protecting Human Research Participants, National Institutes of Health"></button>
+            </div><div class="col__year"><span class="y4">2018</span><span class="y2">18</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2019</span><span class="y2">19</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2020</span><span class="y2">20</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2021</span><span class="y2">21</span></div></li>
+            <li class="col"><div class="col__stack">
+              <button type="button" class="dot" style="--i:1" data-year="2022" data-name="Occupational Health &amp; Safety for Health Professionals (COVID-19)" data-by="World Health Organization" aria-label="2022: Occupational Health and Safety for Health Professionals, COVID-19, World Health Organization"></button>
+              <button type="button" class="dot" style="--i:2" data-year="2022" data-name="Infection Prevention &amp; Control (COVID-19)" data-by="World Health Organization" aria-label="2022: Infection Prevention and Control, COVID-19, World Health Organization"></button>
+              <button type="button" class="dot" style="--i:3" data-year="2022" data-name="Mpox: Epidemiology, Preparedness &amp; Response" data-by="World Health Organization" aria-label="2022: Mpox: Epidemiology, Preparedness and Response, World Health Organization"></button>
+              <button type="button" class="dot" style="--i:4" data-year="2022" data-name="IMS Level 2: Working Within the Incident Management System" data-by="World Health Organization" aria-label="2022: IMS Level 2: Working Within the Incident Management System, World Health Organization"></button>
+              <button type="button" class="dot" style="--i:5" data-year="2022" data-name="Healthy and Safe Telework" data-by="World Health Organization" aria-label="2022: Healthy and Safe Telework, World Health Organization"></button>
+            </div><div class="col__year"><span class="y4">2022</span><span class="y2">22</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2023</span><span class="y2">23</span></div></li>
+            <li class="col"><div class="col__stack"></div><div class="col__year"><span class="y4">2024</span><span class="y2">24</span></div></li>
+            <li class="col"><div class="col__stack">
+              <button type="button" class="dot" style="--i:6" data-year="2025" data-name="The ADA and Employment (Title I)" data-by="The New England ADA Center" aria-label="2025: The ADA and Employment, Title I, The New England ADA Center"></button>
+            </div><div class="col__year"><span class="y4">2025</span><span class="y2">25</span></div></li>
+            <li class="col"><div class="col__stack">
+              <button type="button" class="dot" style="--i:7" data-year="2026" data-name="Public Health Ethics" data-by="Pan American Health Organization (PAHO/WHO)" aria-label="2026: Public Health Ethics, Pan American Health Organization"></button>
+              <button type="button" class="dot" style="--i:8" data-year="2026" data-name="McKinsey.org Forward Program" data-by="McKinsey &amp; Company" aria-label="2026: McKinsey.org Forward Program, McKinsey and Company"></button>
+            </div><div class="col__year"><span class="y4">2026</span><span class="y2">26</span></div></li>
+          </ol>
+
+          <div class="chart__spans">
+            <div class="span span--degree" style="--from:1;--to:11">
+              <p class="span__label"><b>BA in Health Promotion</b><span>, <span lang="es">Universidad de Costa Rica</span>, 2015 to 2024</span></p>
+              <div class="span__bar" style="--j:0"></div>
+            </div>
+            <div class="span span--long" style="--from:2;--to:11">
+              <p class="span__label"><b>Public Health Project Assistant</b><span>, University of Costa Rica and community organizations, 2016 to 2024</span></p>
+              <div class="span__bar" style="--j:1"></div>
+            </div>
+            <div class="span span--now" style="--from:10;--to:13">
+              <p class="span__label"><b>Project Officer</b><span>, DNI Costa Rica, 2024 to present</span></p>
+              <div class="span__bar" style="--j:2"></div>
+            </div>
+            <div class="span span--now" style="--from:10;--to:13">
+              <p class="span__label"><b>Bilingual Guest Relations Coordinator</b><span>, APTS Centro Colón, July 2024 to present</span></p>
+              <div class="span__bar" style="--j:3"></div>
+            </div>
+          </div>
+          <p class="legend"><span><i aria-hidden="true"></i>Certification</span><span><i class="bar teal" aria-hidden="true"></i>Degree</span><span><i class="bar" aria-hidden="true"></i>Past role</span><span><i class="bar now" aria-hidden="true"></i>Current role</span></p>
+        </div>
+
+        <div class="readout" id="readout" aria-hidden="true">
+          <p class="readout__year" id="r-year">2018 to 2026</p>
+          <p class="readout__name" id="r-name">Nine certifications</p>
+          <p class="readout__by" id="r-by">Hover over a dot, or tap it, to see which one it is.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="skills" aria-labelledby="h-skills">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Key skills</p><h2 class="sec__title" id="h-skills">What I bring to a team</h2></div>
+      </div>
+      <dl class="skills">
+        <div class="skill">
+          <dt><small>01</small>Case management</dt>
+          <dd>Triage and follow-up, referrals, issue resolution and escalation, with documentation review at every step.<span class="chips"><span class="chip">Triage</span><span class="chip">Referrals</span><span class="chip">Escalation</span><span class="chip">Follow-up</span></span></dd>
+        </div>
+        <div class="skill">
+          <dt><small>02</small>Data collection and analysis</dt>
+          <dd>Designing, running and analyzing data collection with vulnerable populations, using quantitative and qualitative methods, and protecting data quality in the field.</dd>
+        </div>
+        <div class="skill">
+          <dt><small>03</small>Data tools and software</dt>
+          <dd>Proficient with these tools for data processing, visualization and reporting:<span class="chips"><span class="chip">SPSS</span><span class="chip">Stata</span><span class="chip">Excel</span><span class="chip">PSI</span><span class="chip">Puzle</span></span></dd>
+        </div>
+        <div class="skill">
+          <dt><small>04</small>Healthcare and case management systems</dt>
+          <dd>A fast learner who adapts to clinical and corporate platforms:<span class="chips"><span class="chip">Salesforce</span><span class="chip">EHR</span><span class="chip">Case management systems</span></span></dd>
+        </div>
+        <div class="skill">
+          <dt><small>05</small>Compliance and documentation</dt>
+          <dd>Confidential case records and audit-ready reports, with safeguarding standards and clinical documentation protocols.<span class="chips"><span class="chip">HIPAA principles</span><span class="chip">ADA Title I</span><span class="chip">Safeguarding</span><span class="chip">Audit-ready reporting</span></span></dd>
+        </div>
+        <div class="skill">
+          <dt><small>06</small>Bilingual client and guest service</dt>
+          <dd>Coordinates safe, smooth arrivals for international guests and handles day-to-day communication in English and Spanish, resolving issues in real time.<span class="chips"><span class="chip">Customer service</span><span class="chip">WhatsApp Business</span><span class="chip">Check-in coordination</span></span></dd>
+        </div>
+        <div class="skill">
+          <dt><small>07</small>Public health research</dt>
+          <dd>Population health assessment, community needs evaluation and evidence-based decision-making, presented clearly to multidisciplinary teams.</dd>
+        </div>
+        <div class="skill">
+          <dt><small>08</small>Problem-solving and project coordination</dt>
+          <dd>Able to analyze complex situations, identify trends and propose solutions, and to manage timelines, field operations and multi-step projects.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="experience" aria-labelledby="h-experience">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Experience</p><h2 class="sec__title" id="h-experience">Where I have worked</h2></div>
+      </div>
+      <div class="timeline">
+        <article class="role role--now">
+          <div class="role__card">
+            <header class="role__head">
+              <h3>Project Officer, Integrémonos Program</h3>
+              <p class="role__dates">February 2024 to present</p>
+              <p class="role__org"><span lang="es">Defensa de Niñas y Niños Internacional</span> (DNI), Costa Rica</p>
+            </header>
+            <ul class="role__list">
+              <li>Provide case assistance and follow-up for participants, documenting needs, service barriers and referrals in line with organizational protocols.</li>
+              <li>Conduct case triage, respond to inquiries, resolve access issues and maintain continuity of services for vulnerable populations.</li>
+              <li>Manage stakeholder relationships with schools, community leaders, volunteers and multidisciplinary health-related teams, so that interventions stay coordinated.</li>
+              <li>Maintain accurate, confidential data in OneDrive and Puzle, and produce audit-ready reports for program oversight and compliance.</li>
+              <li>Apply principles aligned with HIPAA and ADA confidentiality, safeguarding standards and clinical documentation best practices.</li>
+              <li>Organize community-level surveys and support fieldwork, data collection and analysis, protecting data quality at every step.</li>
+              <li>Work with multidisciplinary teams to turn that data into accurate, actionable findings that guide evidence-based interventions and improve service delivery.</li>
+              <li>Contribute to program evaluation, documentation and reporting.</li>
+              <li>Facilitate participatory methodologies to assess community needs and promote positive health behaviors.</li>
+              <li>Ensure operational and administrative processes follow institutional policies, manuals and compliance requirements.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role role--now">
+          <div class="role__card">
+            <header class="role__head">
+              <h3>Bilingual Guest Relations Coordinator</h3>
+              <p class="role__dates">July 2024 to present</p>
+              <p class="role__org">APTS Centro Colón, San José, Costa Rica · Part-time</p>
+            </header>
+            <ul class="role__list">
+              <li>Coordinate guest arrivals from start to finish, confirming travel details, arrival times and access instructions so guests reach their apartment safely and on time.</li>
+              <li>Act as the main English-speaking point of contact for guests on short- and long-term stays.</li>
+              <li>Manage day-to-day guest communication through WhatsApp chat, answering questions quickly and keeping guests informed before, during and after check-in.</li>
+              <li>Resolve guest questions and issues in real time, and escalate to the right team when needed.</li>
+              <li>Deliver friendly, professional customer service in English and Spanish, so guests feel welcome and supported throughout their stay.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="role">
+          <div class="role__card">
+            <header class="role__head">
+              <h3>Public Health Project Assistant, multiple roles</h3>
+              <p class="role__dates">2016 to 2024</p>
+              <p class="role__org">University of Costa Rica and community organizations</p>
+            </header>
+            <ul class="role__list">
+              <li>Supported case documentation, data collection and reporting for wellness and public health initiatives serving vulnerable populations.</li>
+              <li>Assisted in resolving participant needs and logistical issues, escalating cases when required.</li>
+              <li>Maintained meticulous records that followed confidentiality and quality standards.</li>
+              <li>Coordinated with stakeholders, including community organizations, local leaders and academic teams.</li>
+              <li>Took part in research and operational tasks on occupational health, COVID-19 response, youth engagement and health promotion for older adults.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="work" aria-labelledby="h-work">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Work samples</p><h2 class="sec__title" id="h-work">Two things I made</h2></div>
+        <p class="sec__sub">Both are my own exercises, not client work. Everything from the Integrémonos program stays confidential.</p>
+      </div>
+
+      <div class="samples">
+        <figure class="sample">
+          <figcaption class="sample__head">
+            <div>
+              <p class="sample__kind">Patient handout</p>
+              <p class="sample__note">Plain language, written in both my working languages</p>
+            </div>
+            <div class="seg" role="group" aria-label="Handout language">
+              <button type="button" data-sheet="en" aria-pressed="true">English</button>
+              <button type="button" data-sheet="es" aria-pressed="false">Español</button>
+            </div>
+          </figcaption>
+          <div class="sample__body">
+            <div class="sheet" data-i18n-skip>
+              <div data-pane="en">
+                <h3>Get ready for your video visit</h3>
+                <p class="lead">Five things to do 15 minutes before your appointment.</p>
+                <ol>
+                  <li><b>Find a quiet, private place with good light.</b><span>Face a window or a lamp so your provider can see you.</span></li>
+                  <li><b>Charge your phone or computer.</b><span>Open the link from the clinic early and test the camera and microphone.</span></li>
+                  <li><b>Have your medicines in front of you.</b><span>Bring the bottles or a list with the dose and how often you take each one.</span></li>
+                  <li><b>Write down your three most important questions.</b><span>Start with the one that worries you most.</span></li>
+                  <li><b>Keep your ID and insurance card nearby.</b><span>Have your pharmacy's phone number ready too.</span></li>
+                </ol>
+                <div class="end">
+                  <p>Prefer to speak Spanish? Ask the clinic for an interpreter when you schedule.</p>
+                  <p><b>If this is an emergency, call 911. Do not wait for your video visit.</b></p>
+                </div>
+              </div>
+              <div data-pane="es" lang="es" hidden>
+                <h3>Prepárese para su consulta por video</h3>
+                <p class="lead">Cinco cosas que hacer 15 minutos antes de su cita.</p>
+                <ol>
+                  <li><b>Busque un lugar tranquilo, privado y con buena luz.</b><span>Póngase frente a una ventana o una lámpara para que su proveedor pueda verle.</span></li>
+                  <li><b>Cargue su teléfono o computadora.</b><span>Abra el enlace de la clínica con tiempo y pruebe la cámara y el micrófono.</span></li>
+                  <li><b>Tenga sus medicamentos a la mano.</b><span>Tenga los frascos o una lista con la dosis y cada cuánto toma cada uno.</span></li>
+                  <li><b>Anote sus tres preguntas más importantes.</b><span>Empiece por la que más le preocupa.</span></li>
+                  <li><b>Tenga cerca su identificación y su tarjeta del seguro.</b><span>Tenga listo también el teléfono de su farmacia.</span></li>
+                </ol>
+                <div class="end">
+                  <p>¿Prefiere hablar en español? Pida un intérprete a la clínica cuando programe su cita.</p>
+                  <p><b>Si es una emergencia, llame al 911. No espere a su consulta por video.</b></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </figure>
+
+        <figure class="sample">
+          <figcaption class="sample__head">
+            <div>
+              <p class="sample__kind">Reading public data</p>
+              <p class="sample__note">A World Bank series, charted and summarised</p>
+            </div>
+          </figcaption>
+          <div class="sample__body">
+            <h3 class="sample__kind" style="font-size:1.25rem">Adolescent births in Costa Rica fell 70% between 2000 and 2024</h3>
+            <p class="sample__note" style="margin-bottom:18px">Births per 1,000 women ages 15 to 19</p>
+            <div class="plot-wrap">
+              <div class="plot-y" aria-hidden="true"><span style="top:0">90</span><span style="top:33.33%">60</span><span style="top:66.67%">30</span><span style="top:100%">0</span></div>
+              <div>
+                <div class="plot" role="img" aria-label="Line chart. The adolescent fertility rate in Costa Rica fell from 83.4 births per 1,000 women ages 15 to 19 in 2000 to 65.6 in 2012 and 24.8 in 2024.">
+                  <svg viewBox="0 0 24 90" preserveAspectRatio="none" aria-hidden="true">
+                    <line class="grid" x1="0" x2="24" y1="30" y2="30"/><line class="grid" x1="0" x2="24" y1="60" y2="60"/>
+                    <path class="ln" d="M0,6.60 L1,12.50 L2,17.80 L3,20.10 L4,21.80 L5,22.90 L6,24.60 L7,22.30 L8,20.10 L9,21.60 L10,26.90 L11,24.50 L12,24.40 L13,28.80 L14,30.30 L15,33.40 L16,36.60 L17,38.90 L18,41.00 L19,47.90 L20,56.60 L21,62.10 L22,63.50 L23,63.70 L24,65.20"/>
+                  </svg>
+                  <i class="pt" style="left:0;top:7.33%"></i><span class="lab" style="left:0;top:7.33%;transform:translate(13px,-55%)">83.4</span>
+                  <i class="pt" style="left:50%;top:27.11%"></i><span class="lab" style="left:50%;top:27.11%;transform:translate(-50%,-175%)">65.6</span>
+                  <i class="pt pt--end" style="left:100%;top:72.44%"></i><span class="lab" style="left:100%;top:72.44%;transform:translate(-100%,85%)">24.8</span>
+                </div>
+                <div class="plot-x" aria-hidden="true"><span>2000</span><span>2006</span><span>2012</span><span>2018</span><span>2024</span></div>
+              </div>
+            </div>
+            <p class="chart-read">The rate held between 63 and 70 from 2004 to 2012, then fell every year. Since 2018 it has dropped by almost half.</p>
+            <button type="button" class="linkish" id="tableToggle" aria-expanded="false" aria-controls="birthTable">Show the data as a table</button>
+            <div class="table-scroll" id="birthTable" hidden>
+              <table class="data-table">
+                <thead><tr><th scope="col">Year</th><th scope="col">Births per 1,000</th></tr></thead>
+                <tbody id="birthRows"></tbody>
+              </table>
+            </div>
+            <p class="chart-src">Source: World Bank, World Development Indicators, series SP.ADO.TFRT (UN Population Division estimates).</p>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="certifications" aria-labelledby="h-certs">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Certifications</p><h2 class="sec__title" id="h-certs">Continuing education</h2></div>
+      </div>
+      <ul class="certs">
+        <li class="cert"><span class="cert__year">2026</span><span class="cert__what">McKinsey.org Forward Program</span><span class="cert__by">McKinsey &amp; Company</span></li>
+        <li class="cert"><span class="cert__year">2026</span><span class="cert__what">Public Health Ethics</span><span class="cert__by">Pan American Health Organization (PAHO/WHO)</span></li>
+        <li class="cert"><span class="cert__year">2025</span><span class="cert__what">The ADA and Employment (Title I)</span><span class="cert__by">The New England ADA Center</span></li>
+        <li class="cert"><span class="cert__year">2022</span><span class="cert__what">Occupational Health &amp; Safety for Health Professionals (COVID-19)</span><span class="cert__by">World Health Organization</span></li>
+        <li class="cert"><span class="cert__year">2022</span><span class="cert__what">Infection Prevention &amp; Control (COVID-19)</span><span class="cert__by">World Health Organization</span></li>
+        <li class="cert"><span class="cert__year">2022</span><span class="cert__what">Mpox: Epidemiology, Preparedness &amp; Response</span><span class="cert__by">World Health Organization</span></li>
+        <li class="cert"><span class="cert__year">2022</span><span class="cert__what">IMS Level 2: Working Within the Incident Management System</span><span class="cert__by">World Health Organization</span></li>
+        <li class="cert"><span class="cert__year">2022</span><span class="cert__what">Healthy and Safe Telework</span><span class="cert__by">World Health Organization</span></li>
+        <li class="cert"><span class="cert__year">2018</span><span class="cert__what">Protecting Human Research Participants</span><span class="cert__by">National Institutes of Health (NIH)</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="education" aria-labelledby="h-edu">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Education</p><h2 class="sec__title" id="h-edu">Academic background</h2></div>
+      </div>
+      <ul class="edu">
+        <li class="edu__item"><p class="edu__when">2015 to 2024</p><p class="edu__what">BA in Health Promotion</p><p class="edu__by" lang="es">Universidad de Costa Rica</p></li>
+        <li class="edu__item"><p class="edu__when">2012</p><p class="edu__what">Medicine coursework, degree not completed</p><p class="edu__by" lang="es">Universidad Latina de Costa Rica</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="hiring" aria-labelledby="h-hiring">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Hiring me</p><h2 class="sec__title" id="h-hiring">Easy to work with, wherever you are</h2></div>
+        <p class="sec__sub">Costa Rica stays on Central Standard Time all year, with no daylight saving, so the overlap never moves.</p>
+      </div>
+
+      <div class="hire">
+        <div>
+          <h3 class="hire-sub" style="font:600 1.1875rem/1.3 var(--display);letter-spacing:-.01em">My workday on your clock</h3>
+          <p style="margin-top:10px;color:var(--ink-soft);font-size:.9375rem">An 8 to 5 day in Costa Rica, shown on each clock. The shaded band is a 9 to 5 day where you are.</p>
+          <div class="tz" id="tz">
+            <div class="tz-row" data-tz="local" data-label="Your time zone"><span class="tz-name"><b>Your time zone</b><small>Detected from your device</small></span><div class="tz-track"><i class="tz-bar"></i></div><span class="tz-val"><b>--</b><small>--</small></span></div>
+            <div class="tz-row" data-tz="America/New_York" data-city="New York" data-label="Eastern"><span class="tz-name"><b>Eastern</b><small>New York</small></span><div class="tz-track"><i class="tz-bar"></i></div><span class="tz-val"><b>--</b><small>--</small></span></div>
+            <div class="tz-row" data-tz="America/Chicago" data-city="Chicago" data-label="Central"><span class="tz-name"><b>Central</b><small>Chicago</small></span><div class="tz-track"><i class="tz-bar"></i></div><span class="tz-val"><b>--</b><small>--</small></span></div>
+            <div class="tz-row" data-tz="America/Denver" data-city="Denver" data-label="Mountain"><span class="tz-name"><b>Mountain</b><small>Denver</small></span><div class="tz-track"><i class="tz-bar"></i></div><span class="tz-val"><b>--</b><small>--</small></span></div>
+            <div class="tz-row" data-tz="America/Los_Angeles" data-city="Los Angeles" data-label="Pacific"><span class="tz-name"><b>Pacific</b><small>Los Angeles</small></span><div class="tz-track"><i class="tz-bar"></i></div><span class="tz-val"><b>--</b><small>--</small></span></div>
+          </div>
+          <p class="tz-key"><span><i aria-hidden="true"></i>My working day</span><span><i class="band" aria-hidden="true"></i>A 9 to 5 where you are</span></p>
+        </div>
+
+        <div>
+          <div class="hire-card">
+            <h3>Roles I am ready for</h3>
+            <p>Full-time, and flexible on title.</p>
+            <ul class="roles">
+              <li><i aria-hidden="true"></i>Case manager or care coordinator</li>
+              <li><i aria-hidden="true"></i>Program officer or coordinator</li>
+              <li><i aria-hidden="true"></i>Public health program coordinator</li>
+              <li><i aria-hidden="true"></i>Bilingual patient or client support</li>
+              <li><i aria-hidden="true"></i>Research or data assistant</li>
+            </ul>
+          </div>
+          <div class="hire-card">
+            <h3>How a company abroad can hire me</h3>
+            <p>I work from Tibás, Costa Rica. Employers outside the country usually hire me through an Employer of Record, which handles the contract, payroll and legal benefits here. Remote, hybrid in the San José area, or on site in Costa Rica all work.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap contact__grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 id="h-contact">Let's work together</h2>
+      <p class="contact__lead">I am ready to work and glad to talk about case management, public health programs, data and reporting, and bilingual service roles. We can talk in English or Spanish.</p>
+      <a class="contact__mail" href="mailto:rroman750@gmail.com">rroman750@gmail.com</a>
+    </div>
+    <dl class="contact__list">
+      <div><dt>Phone</dt><dd><a href="tel:+50689217923">+506 8921 7923</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/roberto-rom%C3%A1n-rodr%C3%ADguez-314051202" target="_blank" rel="noopener">Roberto Román Rodríguez</a></dd></div>
+      <div><dt>Languages</dt><dd>Spanish (native), English (fluent)</dd></div>
+      <div><dt>Location</dt><dd>Tibás, Costa Rica</dd></div>
+    </dl>
+  </div>
+  <div class="wrap foot">
+    <span>© 2026 Roberto Román Rodríguez</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
 
 <script>
-  // Where the client's choice goes. Leave blank and the client picks the chat or types the address.
-  const SEND_TO_WHATSAPP = "";  // digits only with country code, e.g. "15551234567"
-  const SEND_TO_EMAIL = "";     // e.g. "you@example.com"
+(function(){
+  var chart = document.getElementById('chart');
+  var dots = Array.prototype.slice.call(document.querySelectorAll('.dot'));
+  var rYear = document.getElementById('r-year');
+  var rName = document.getElementById('r-name');
+  var rBy = document.getElementById('r-by');
 
-  const OPTIONS = ["A", "B", "C", "D"];
-  const $ = id => document.getElementById(id);
-
-  /* ---------- Language ---------- */
-  const T = {
-    "Roberto Román Rodríguez: website options": "Roberto Román Rodríguez: opciones de sitio web",
-    "Show Option A": "Mostrar la Opción A",
-    "Show Option B": "Mostrar la Opción B",
-    "Show Option C": "Mostrar la Opción C",
-    "Show Option D": "Mostrar la Opción D",
-    "Option A, the cream and mint design": "Opción A, el diseño crema y menta",
-    "Option B, the bold teal design": "Opción B, el diseño verde azulado",
-    "Option C, the deep navy design": "Opción C, el diseño azul profundo",
-    "Option D, the light editorial design": "Opción D, el diseño claro editorial",
-    "Preview:": "Vista previa:",
-    "Option A": "Opción A",
-    "Option B": "Opción B",
-    "Option C": "Opción C",
-    "Option D": "Opción D",
-    "I like this one": "Me gusta esta",
-    "Pick this": "Elijo esta",
-    "Add any notes or changes you'd like, then send your choice.": "Agrega las notas o los cambios que quieras y envía tu elección.",
-    "Notes (optional)": "Notas (opcional)",
-    "e.g. Love this one, but can the button be blue?": "Por ejemplo: me encanta esta, ¿el botón puede ser azul?",
-    "Send on WhatsApp": "Enviar por WhatsApp",
-    "Send by email": "Enviar por correo",
-    "Copy my choice": "Copiar mi elección",
-    "Keep looking": "Seguir viendo"
-  };
-  const COPY = {
-    en: { picked: o => "You picked Option " + o, subject: o => "Website choice: Option " + o,
-          body: (o, n) => "Roberto's portfolio: I choose Option " + o + ".\n\nNotes:\n" + (n || "(none)"),
-          copied: "Copied. Paste it into a message.", manual: "Select the text above and copy it." },
-    es: { picked: o => "Elegiste la Opción " + o, subject: o => "Elección de sitio web: Opción " + o,
-          body: (o, n) => "Portafolio de Roberto: elijo la Opción " + o + ".\n\nNotas:\n" + (n || "(ninguna)"),
-          copied: "Copiado. Pégalo en un mensaje.", manual: "Selecciona el texto de arriba y cópialo." }
-  };
-  const origTitle = document.title;
-  let lang = "en";
-  let current = "A";
-  const origText = new WeakMap(), origAttr = new WeakMap();
-
-  function tellFrames() {
-    OPTIONS.forEach(o => {
-      const w = $("frame" + o).contentWindow;
-      if (w) { try { w.postMessage({ rrLang: lang }, "*"); } catch (e) {} }
+  function show(dot){
+    dots.forEach(function(d){
+      var on = d === dot;
+      d.classList.toggle('is-active', on);
+      d.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    rYear.textContent = dot.dataset.year;
+    rName.textContent = dot.dataset.name;
+    rBy.textContent = dot.dataset.by;
   }
-  function setLang(to) {
-    lang = (to === "es") ? "es" : "en";
-    document.documentElement.lang = lang;
-    document.querySelectorAll("[data-i18n]").forEach(el => {
-      if (!origText.has(el)) origText.set(el, el.textContent);
-      const en = origText.get(el);
-      el.textContent = (lang === "es" && T[en]) ? T[en] : en;
-    });
-    document.querySelectorAll("[data-i18n-attr]").forEach(el => {
-      const a = el.getAttribute("data-i18n-attr");
-      if (!origAttr.has(el)) origAttr.set(el, el.getAttribute(a));
-      const en = origAttr.get(el);
-      el.setAttribute(a, (lang === "es" && T[en]) ? T[en] : en);
-    });
-    document.title = (lang === "es" && T[origTitle]) ? T[origTitle] : origTitle;
-    $("modalTitle").textContent = COPY[lang].picked(current);
-    try { localStorage.setItem("rrLang", lang); } catch (e) {}
-    tellFrames();
-    refreshLinks();
-  }
-  // Keep the shell in step if someone switches language inside a design.
-  window.addEventListener("message", e => {
-    if (e.data && (e.data.rrLangFromFrame === "en" || e.data.rrLangFromFrame === "es") && e.data.rrLangFromFrame !== lang) setLang(e.data.rrLangFromFrame);
-  });
-  OPTIONS.forEach(o => $("frame" + o).addEventListener("load", () => {
-    try { $("frame" + o).contentWindow.postMessage({ rrLang: lang }, "*"); } catch (e) {}
-  }));
-
-  /* ---------- Choosing ---------- */
-  // The designs switch with plain radio buttons, so switching works even where scripts are off.
-  function showOption(opt) { $("opt" + opt).checked = true; current = opt; }
-  function readCurrent() { current = OPTIONS.find(o => $("opt" + o).checked) || "A"; }
-  OPTIONS.forEach(o => { $("opt" + o).onchange = readCurrent; });
-  function message() { return COPY[lang].body(current, $("notes").value.trim()); }
-  function refreshLinks() {
-    const text = encodeURIComponent(message());
-    $("sendWa").href = "https://wa.me/" + SEND_TO_WHATSAPP + "?text=" + text;
-    $("sendEm").href = "mailto:" + SEND_TO_EMAIL + "?subject=" + encodeURIComponent(COPY[lang].subject(current)) + "&body=" + text;
-  }
-  function openPick() {
-    readCurrent();
-    $("modalTitle").textContent = COPY[lang].picked(current);
-    $("status").textContent = "";
-    refreshLinks();
-    $("modal").classList.add("show");
-    $("notes").focus();
-  }
-  function closePick() { $("modal").classList.remove("show"); $("btnPick").focus(); }
-
-  $("btnPick").onclick = openPick;
-  $("keep").onclick = closePick;
-  $("notes").oninput = refreshLinks;
-  $("modal").onclick = e => { if (e.target === $("modal")) closePick(); };
-  $("sendCp").onclick = async () => {
-    try { await navigator.clipboard.writeText(message()); $("status").textContent = COPY[lang].copied; }
-    catch (e) { $("notes").value = message(); $("notes").select(); $("status").textContent = COPY[lang].manual; }
-  };
-  // Keyboard: 1 to 4 switches designs, Escape closes the dialog
-  document.addEventListener("keydown", e => {
-    if (e.key === "Escape" && $("modal").classList.contains("show")) return closePick();
-    if (e.target.tagName === "TEXTAREA") return;
-    const i = OPTIONS[Number(e.key) - 1];
-    if (i) showOption(i);
+  dots.forEach(function(d){
+    d.addEventListener('mouseenter', function(){ show(d); });
+    d.addEventListener('focus', function(){ show(d); });
+    d.addEventListener('click', function(){ show(d); });
   });
 
-  let start = (location.search.match(/[?&]lang=(en|es)\b/) || [])[1];
-  if (!start) { try { const s = localStorage.getItem("rrLang"); if (s === "en" || s === "es") start = s; } catch (e) {} }
-  setLang(start || "en");
+  if ('IntersectionObserver' in window) {
+    var plotted = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { chart.classList.add('is-in'); plotted.disconnect(); }
+      });
+    }, { threshold: 0.3 });
+    plotted.observe(chart);
+
+    var links = {};
+    document.querySelectorAll('.nav__links a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        Object.keys(links).forEach(function(id){
+          if (id === e.target.id) links[id].setAttribute('aria-current', 'true');
+          else links[id].removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    Object.keys(links).forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) spy.observe(el);
+    });
+  } else {
+    chart.classList.add('is-in');
+  }
+})();
 </script>
+
+<script>
+(function () {
+  "use strict";
+  var CR = "America/Costa_Rica";
+  function loc() { return document.documentElement.lang === "es" ? "es-CR" : "en-US"; }
+
+  /* live clock in the hero */
+  var clockEl = document.getElementById("live-clock");
+  function tickClock() {
+    if (!clockEl) return;
+    try {
+      clockEl.textContent = new Intl.DateTimeFormat(loc(), { timeZone: CR, hour: "numeric", minute: "2-digit" }).format(new Date());
+    } catch (e) {}
+  }
+  tickClock(); setInterval(tickClock, 20000);
+
+  /* the handout switches language on its own, and follows the page when that changes */
+  var segs = document.querySelectorAll("[data-sheet]");
+  var panes = document.querySelectorAll("[data-pane]");
+  function sheet(to) {
+    segs.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.sheet === to ? "true" : "false"); });
+    panes.forEach(function (p) { p.hidden = p.dataset.pane !== to; });
+  }
+  segs.forEach(function (b) { b.addEventListener("click", function () { sheet(b.dataset.sheet); }); });
+
+  /* the chart data, as a table for anyone who wants the numbers */
+  var V = [83.4,77.5,72.2,69.9,68.2,67.1,65.4,67.7,69.9,68.4,63.1,65.5,65.6,61.2,59.7,56.6,53.4,51.1,49.0,42.1,33.4,27.9,26.5,26.3,24.8];
+  var rows = document.getElementById("birthRows");
+  if (rows) rows.innerHTML = V.map(function (v, i) { return "<tr><td>" + (2000 + i) + "</td><td>" + v.toFixed(1) + "</td></tr>"; }).join("");
+  var tgl = document.getElementById("tableToggle"), tbl = document.getElementById("birthTable");
+  if (tgl && tbl) {
+    tgl.addEventListener("click", function () {
+      var open = tbl.hidden;
+      tbl.hidden = !open;
+      tgl.setAttribute("aria-expanded", open ? "true" : "false");
+      tgl.textContent = open ? TXT().hideTable : TXT().showTable;
+    });
+  }
+  function TXT() {
+    return document.documentElement.lang === "es"
+      ? { showTable: "Ver los datos como tabla", hideTable: "Ocultar la tabla", yours: "Su zona horaria", device: "Detectada en su dispositivo", hrs: function (n) { return n + (n === 1 ? " hora" : " horas") + " dentro de una jornada de 9 a 5"; }, none: "Sin traslape con una jornada de 9 a 5" }
+      : { showTable: "Show the data as a table", hideTable: "Hide the table", yours: "Your time zone", device: "Detected from your device", hrs: function (n) { return n + (n === 1 ? " hour" : " hours") + " inside a 9 to 5"; }, none: "No overlap with a 9 to 5" };
+  }
+
+  /* my 8 to 5 in Costa Rica, drawn on the visitor's clock and on the four U.S. zones */
+  var TRACK_FROM = 6, TRACK_TO = 21;          // the bar runs from 6:00 to 21:00 local
+  function partsIn(tz, d) {
+    var o = {};
+    new Intl.DateTimeFormat("en-GB", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+      .formatToParts(d).forEach(function (p) { o[p.type] = p.value; });
+    return o;
+  }
+  function hourIn(tz, d) { var p = partsIn(tz, d); return (+p.hour) + (+p.minute) / 60; }
+
+  function drawHours() {
+    var tzBox = document.getElementById("tz");
+    if (!tzBox) return;
+    var t = partsIn(CR, new Date());
+    // 08:00 and 17:00 in Costa Rica, which sits on UTC-6 all year
+    var start = new Date(Date.UTC(+t.year, +t.month - 1, +t.day, 14, 0));
+    var end = new Date(Date.UTC(+t.year, +t.month - 1, +t.day, 23, 0));
+    var mine, txt = TXT();
+
+    try { mine = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { mine = null; }
+
+    // if the visitor is already in one of the four zones, mark that row instead of repeating it
+    var listed = Array.prototype.map.call(tzBox.querySelectorAll(".tz-row"), function (r) { return r.dataset.tz; });
+    var alreadyListed = mine && listed.indexOf(mine) > -1;
+
+    tzBox.querySelectorAll(".tz-row").forEach(function (row) {
+      var isLocalRow = row.dataset.tz === "local";
+      var tz = isLocalRow ? mine : row.dataset.tz;
+      if (!tz || (isLocalRow && alreadyListed)) { row.hidden = true; return; }
+      row.hidden = false;
+      row.classList.toggle("is-you", isLocalRow || tz === mine);
+      if (isLocalRow) {
+        row.querySelector(".tz-name b").textContent = txt.yours;
+        row.querySelector(".tz-name small").textContent = tz.split("/").pop().replace(/_/g, " ");
+      } else if (tz === mine) {
+        row.querySelector(".tz-name small").textContent = txt.yours;
+      } else {
+        row.querySelector(".tz-name small").textContent = row.dataset.city || row.querySelector(".tz-name small").textContent;
+      }
+      var s = hourIn(tz, start), e = hourIn(tz, end);
+      if (e <= s) e += 24;
+      var left = Math.max(0, (s - TRACK_FROM) / (TRACK_TO - TRACK_FROM) * 100);
+      var right = Math.min(100, (e - TRACK_FROM) / (TRACK_TO - TRACK_FROM) * 100);
+      var bar = row.querySelector(".tz-bar");
+      bar.style.left = left + "%";
+      bar.style.width = Math.max(0, right - left) + "%";
+      var fmt = function (hh) {
+        var d = new Date(Date.UTC(2000, 0, 1, Math.floor(hh % 24), Math.round((hh % 1) * 60)));
+        return new Intl.DateTimeFormat(loc(), { timeZone: "UTC", hour: "numeric", minute: "2-digit" }).format(d);
+      };
+      var overlap = Math.max(0, Math.min(e, 17) - Math.max(s, 9));
+      row.querySelector(".tz-val b").textContent = fmt(s) + " \u2013 " + fmt(e);
+      row.querySelector(".tz-val small").textContent = overlap > 0 ? txt.hrs(Math.round(overlap)) : txt.none;
+    });
+  }
+  drawHours();
+
+  /* keep everything in step when the page language changes */
+  document.addEventListener("rrlang", function (e) {
+    tickClock();
+    drawHours();
+    if (tgl && tbl) tgl.textContent = tbl.hidden ? TXT().showTable : TXT().hideTable;
+    sheet(e.detail === "es" ? "es" : "en");
+  });
+})();
+</script>
+<script src="assets/i18n.js"></script>
 </body>
 </html>
