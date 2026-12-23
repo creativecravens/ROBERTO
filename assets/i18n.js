@@ -36,7 +36,6 @@
   "Audit-ready reporting": "Informes listos para auditoría",
   "BA in Health Promotion": "Bachillerato en Promoción de la Salud",
   "Back to top": "Volver arriba",
-  "Based in": "Ubicación",
   "Bilingual (Spanish/English) public health professional in Costa Rica with case management and data experience since 2016. Project Officer at Defensa de Niñas y Niños Internacional (DNI), serving vulnerable populations.": "Profesional en salud pública bilingüe (español/inglés) en Costa Rica, con experiencia en gestión de casos y datos desde 2016. Oficial de Proyecto en Defensa de Niñas y Niños Internacional (DNI), al servicio de poblaciones vulnerables.",
   "Bilingual Guest Relations Coordinator": "Coordinador Bilingüe de Atención a Huéspedes",
   "Bilingual Guest Relations Coordinator, APTS Centro Colón": "Coordinador Bilingüe de Atención a Huéspedes, APTS Centro Colón",
@@ -72,7 +71,7 @@
   "Customer service": "Servicio al cliente",
   "Data collection and analysis": "Recolección y análisis de datos",
   "Data tools and software": "Herramientas y software de datos",
-  "Data, case management, community programs and bilingual guest relations. Based in Tibás, Costa Rica.": "Datos, gestión de casos, programas comunitarios y atención bilingüe a huéspedes. Ubicado en Tibás, Costa Rica.",
+  "Data, case management, community programs and bilingual guest relations. Works remotely from anywhere in the world, currently in San José, Costa Rica.": "Datos, gestión de casos, programas comunitarios y atención bilingüe a huéspedes. Trabaja de forma remota desde cualquier parte del mundo, actualmente en San José, Costa Rica.",
   "Data, people and follow-through": "Datos, personas y seguimiento",
   "Degree": "Título",
   "Deliver friendly, professional customer service in English and Spanish, so guests feel welcome and supported throughout their stay.": "Doy un servicio al cliente cercano y profesional en inglés y español, para que los huéspedes se sientan bienvenidos y acompañados durante toda su estancia.",
@@ -100,7 +99,7 @@
   "I am a bilingual public health professional with case management and data experience since 2016. I specialize in turning community data into actionable insights that support vulnerable populations and improve healthcare outcomes.": "Soy profesional en salud pública, bilingüe, con experiencia en gestión de casos y datos desde 2016. Me especializo en convertir los datos comunitarios en información accionable que apoya a poblaciones vulnerables y mejora los resultados en salud.",
   "I am ready to work and glad to talk about case management, public health programs, data and reporting, and bilingual service roles. We can talk in English or Spanish.": "Estoy listo para trabajar y con gusto converso sobre gestión de casos, programas de salud pública, datos e informes y puestos de servicio bilingüe. Podemos hablar en inglés o en español.",
   "I connect people in vulnerable situations with the services they need, and I keep the records that show what was done and why. Bilingual public health professional, case management and data since 2016.": "Conecto a personas en situación de vulnerabilidad con los servicios que necesitan y mantengo los registros que muestran qué se hizo y por qué. Profesional en salud pública bilingüe, en gestión de casos y datos desde 2016.",
-  "I work from Tibás, Costa Rica. Employers outside the country usually hire me through an Employer of Record, which handles the contract, payroll and legal benefits here. Remote, hybrid in the San José area, or on site in Costa Rica all work.": "Trabajo desde Tibás, Costa Rica. Las empresas del exterior suelen contratarme mediante un Employer of Record, que se encarga del contrato, la planilla y los beneficios de ley en el país. Remoto, híbrido en el área de San José o presencial en Costa Rica, todo funciona.",
+  "I work remotely from anywhere in the world, and my current location is San José, Costa Rica. Employers outside the country usually hire me through an Employer of Record, which handles the contract, payroll and legal benefits here. Hybrid in the San José area or on site in Costa Rica also work.": "Trabajo de forma remota desde cualquier parte del mundo y mi ubicación actual es San José, Costa Rica. Las empresas del exterior suelen contratarme mediante un Employer of Record, que se encarga del contrato, la planilla y los beneficios de ley en el país. También funciona híbrido en el área de San José o presencial en Costa Rica.",
   "In public health work since": "En salud pública desde",
   "July 2024 to present": "Julio 2024 a la fecha",
   "July 2024 to present, part-time": "Julio 2024 a la fecha, medio tiempo",
@@ -176,7 +175,9 @@
   "World Health Organization": "Organización Mundial de la Salud",
   "Year": "Año",
   "Your time zone": "Su zona horaria",
-  "in Tibás": "en Tibás"
+  "in San José": "en San José",
+  "Works remotely from anywhere in the world": "Trabaja de forma remota desde cualquier parte del mundo",
+  "Current location: San José, Costa Rica": "Ubicación actual: San José, Costa Rica"
 };
   var ATTRS = ["alt", "aria-label", "title", "placeholder", "data-name", "data-by"];
   var textOrig = new WeakMap();

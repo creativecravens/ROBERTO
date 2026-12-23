@@ -16,7 +16,7 @@ His professional site, built for recruiters. One page, English and Spanish.
 
 ## What is on the page
 
-Hero with a live Tibás clock, the stats strip, profile, the ten-year career chart,
+Hero with a live San José clock, the stats strip, profile, the ten-year career chart,
 skills, experience, two work samples, certifications, education, a hiring section
 and contact.
 
@@ -46,7 +46,7 @@ A visitor whose browser is set to Spanish gets Spanish on the first visit.
 
 ## His details, as published here
 
-rroman750@gmail.com · +506 8921 7923 · Tibás, Costa Rica · LinkedIn.
+rroman750@gmail.com · +506 8921 7923 · works remotely from anywhere, currently in San José, Costa Rica · LinkedIn.
 Project Officer, Integrémonos Program, DNI Costa Rica, February 2024 to present.
 Bilingual Guest Relations Coordinator, APTS Centro Colón, July 2024 to present,
 part-time. Public Health Project Assistant, Universidad de Costa Rica and
